@@ -107,6 +107,8 @@ window.addEventListener("scroll", () => {
             div.classList.add("show");
         });
     } else {
-        div.classList.remove("show");
+        helpBox.forEach((div) => {
+            div.classList.remove("show");
+        });
     }
 });
